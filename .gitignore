@@ -1,0 +1,65 @@
+# Environment
+.env
+credentials.py
+
+# Data files (too large)
+*.csv
+*.db
+*.zip
+*.exe
+
+# Model files
+*.pkl
+*.h5
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Directories
+data/
+db/
+exports/
+artifacts/
+mlruns/
+models/
+reports/
+projection explanation/
+
+# Old/extra files
+pred.py
+pred1.py
+pred2.py
+ppred.py
+test.py
+test1.py
+test2.py
+app2.py
+new.py
+new1.py
+ml.py
+check.py
+read_s3_data.py
+test_s3_connection.py
+auto_train.py
+enhanced_statistical_testing.py
+testing.py
+streamlit.py
+ngrok.exe
+
+# Docs we don't need
+ENHANCED_TESTING_INTEGRATION_GUIDE.md
+ENHANCED_TESTING_SUMMARY.txt
+TESTING_GUIDE.md
+TEST_SUMMARY.md
+VISUAL_SUMMARY.txt
+test_results.txt
+README_old.md
+expected_features.txt
+test_sales_forecasting.py
