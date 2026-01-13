@@ -19,6 +19,7 @@ from sqlalchemy import create_engine, Column, Integer, String, Float, DateTime, 
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import QueuePool
+from alert_system import check_and_alert
 
 # Load environment variables
 load_dotenv()
@@ -1026,6 +1027,8 @@ class UltimatePredictionSystem:
         if not records:
             return
         self.db.save_predictions_batch(records)
+        # Check for stockout alerts
+        check_and_alert(records)
      
 
     def export_predictions_to_csv(self):
